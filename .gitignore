@@ -1,0 +1,8 @@
+# Build output
+dist/
+*.exe
+*.sha256
+*.pdb
+
+# Registry backups
+*.reg
